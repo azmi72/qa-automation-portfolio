@@ -33,11 +33,12 @@ export class HomePage {
     sentSubject(subject: string): Locator {
         return this.page.getByText(subject);
     }
- 
+
     errorMessage(text: string): Locator {
         return this.page.getByText(text);
     }
 
+    // Action methods
     async goto(): Promise<void> {
         await this.page.goto('/');
     }

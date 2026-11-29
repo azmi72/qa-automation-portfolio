@@ -20,6 +20,7 @@ export class AdminLoginPage {
         return this.page.getByRole('alert').filter({ hasText: text });
     }
 
+    // Action methods
     async goto(): Promise<void> {
         await this.page.goto('/admin');
     }
