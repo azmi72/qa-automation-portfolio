@@ -11,3 +11,6 @@ export const CREDENTIALS: Credentials = { username: 'admin', password: 'password
 
 // UI helper
 export const PLATFORM_CREDENTIALS: Credentials = { username: 'admin', password: 'password' };
+
+// UI helper
+export const ADMIN_STATE = 'playwright/.auth/admin.json';

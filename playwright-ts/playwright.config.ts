@@ -11,6 +11,18 @@ export default defineConfig({
         },
         // UI helper
         {
+            name: 'ui-setup',
+            testDir: './tests/ui',
+            use: {
+                ...devices['Desktop Chrome'],
+                baseURL: UI_BASE_URL,
+                trace: 'on-first-retry',
+                screenshot: 'only-on-failure',
+            },
+            testMatch: /.*\.setup\.ts/,
+        },
+        // UI helper
+        {
             name: 'ui',
             testDir: './tests/ui',
             use: {
@@ -19,6 +31,7 @@ export default defineConfig({
                 trace: 'on-first-retry',
                 screenshot: 'only-on-failure',
             },
+            dependencies: ['ui-setup'],
         },
     ],
     reporter: [['list'], ['html', { open: 'never' }]], // Shared (API + UI)
