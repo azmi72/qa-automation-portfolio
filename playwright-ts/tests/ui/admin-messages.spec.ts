@@ -25,3 +25,22 @@ test('a contact message appears on the admin messages page', { tag: '@positive' 
     await expect(adminMessagesPage.detailDialog).toContainText(contactMessage.subject);
     await expect(adminMessagesPage.detailDialog).toContainText(contactMessage.description);
 });
+
+test('a message sent through the API shows its sender, email, and text to the admin', { tag: '@positive' }, async ({ platformApiClient, contactMessage, adminMessagesPage }) => {
+    // Same subject as contactMessage, so the fixture still finds and deletes this message
+    const message = { ...contactMessage, name: 'API Sender' };
+
+    const response = await platformApiClient.createMessage(message);
+    expect(response.status()).toBe(201);
+
+    await adminMessagesPage.goto();
+
+    await expect(adminMessagesPage.messageRow(message.subject)).toBeVisible();
+    await expect(adminMessagesPage.nameCell(message.subject)).toHaveText('API Sender');
+
+    await adminMessagesPage.clickMessageDetail(message.subject);
+
+    await expect(adminMessagesPage.detailDialog).toBeVisible();
+    await expect(adminMessagesPage.detailDialog).toContainText(`Email: ${message.email}`);
+    await expect(adminMessagesPage.detailDialog).toContainText(message.description);
+});
