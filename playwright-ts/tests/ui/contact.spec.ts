@@ -1,9 +1,7 @@
 import { test, expect } from '../../src/ui-fixtures.ts';
 import { buildMessage } from '../../src/message-data.ts';
 
-test('contact form with valid data shows a thank you message', { tag: '@positive' }, async ({ homePage }) => {
-    const contactMessage = buildMessage();
-
+test('contact form with valid data shows a thank you message', { tag: '@positive' }, async ({ homePage, contactMessage }) => {
     await homePage.goto();
     await homePage.sendMessage(contactMessage);
 
