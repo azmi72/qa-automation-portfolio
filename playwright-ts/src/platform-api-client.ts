@@ -1,7 +1,7 @@
 import type { APIRequestContext, APIResponse } from '@playwright/test';
-import type { RoomPayload } from './platform.types.ts';
+import type { ContactMessage, RoomPayload } from './platform.types.ts';
+import type { Credentials } from './booking.types.ts';
 import { buildAuthHeaders } from './auth.ts';
-import { Credentials } from './booking.types.ts';
 
 // UI helper
 export class PlatformApiClient {
@@ -25,6 +25,10 @@ export class PlatformApiClient {
 
     async getMessages(): Promise<APIResponse> {
         return this.request.get('/api/message');
+    }
+
+    async createMessage(message: ContactMessage): Promise<APIResponse> {
+        return this.request.post('/api/message', { data: message });
     }
 
     async deleteMessage(id: number, token?: string): Promise<APIResponse> {
