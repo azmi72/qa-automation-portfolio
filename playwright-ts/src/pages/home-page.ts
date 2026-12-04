@@ -1,5 +1,5 @@
 import type { Locator, Page } from '@playwright/test';
-import type { ContactMessage } from '../message-data.ts';
+import type { ContactMessage } from '../platform.types.ts';
 
 // UI helper
 export class HomePage {
