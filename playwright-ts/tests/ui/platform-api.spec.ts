@@ -1,5 +1,5 @@
-import { test, expect } from '../../src/ui-fixtures.ts';
-import type { Room } from '../../src/platform.types.ts';
+import { test, expect } from '../../src/fixtures/ui-fixtures.ts';
+import type { Room } from '../../src/types/platform.types.ts';
 
 // Corrects finding P2 from the playbook: creating a message returns 201 Created, as expected
 test('sending a contact message through the API returns 201', { tag: '@positive' }, async ({ platformApiClient, contactMessage }) => {

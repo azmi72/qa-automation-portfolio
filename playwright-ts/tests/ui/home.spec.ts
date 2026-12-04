@@ -1,4 +1,4 @@
-import { test, expect } from '../../src/ui-fixtures.ts';
+import { test, expect } from '../../src/fixtures/ui-fixtures.ts';
 
 test('home page shows the correct title and main heading', { tag: ['@smoke', '@positive'] }, async ({ homePage, page }) => {
     await homePage.goto();

@@ -1,8 +1,8 @@
 import { test as base, expect } from '@playwright/test';
-import type { Booking, CreateBookingResponse } from './booking.types.ts';
-import { buildBookingPayload } from './booking-data.ts';
-import { BASE_URL, CREDENTIALS } from './config.ts';
-import { BookingClient } from './booking-client.ts';
+import type { Booking, CreateBookingResponse } from '../types/booking.types.ts';
+import { buildBookingPayload } from '../data/booking-data.ts';
+import { BASE_URL, CREDENTIALS } from '../config.ts';
+import { BookingClient } from '../clients/booking-client.ts';
 
 type TestFixtures = { payload: Booking; newPayload: Booking; bookingId: number; bookingClient: BookingClient };
 type WorkerFixtures = { token: string };

@@ -1,6 +1,6 @@
 import type { APIRequestContext, APIResponse } from '@playwright/test';
-import type { Booking, Credentials } from './booking.types.ts';
-import { buildAuthHeaders } from './auth.ts';
+import type { Booking, Credentials } from '../types/booking.types.ts';
+import { buildAuthHeaders } from '../utils/auth.ts';
 
 // API helper
 export class BookingClient {

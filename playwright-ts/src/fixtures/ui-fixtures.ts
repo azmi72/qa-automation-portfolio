@@ -1,13 +1,13 @@
 import { test as base, expect } from '@playwright/test';
-import { HomePage } from './pages/home-page.ts';
-import { AdminLoginPage } from './pages/admin-login-page.ts';
-import { AdminMessagesPage } from './pages/admin-messages-page.ts';
-import { PlatformApiClient } from './platform-api-client.ts';
-import { PLATFORM_CREDENTIALS, UI_BASE_URL } from './config.ts';
-import { buildRoomPayload } from './room-data.ts';
-import { buildMessage } from './message-data.ts';
-import type { ContactMessage, MessageSummary, Room, RoomPayload } from './platform.types.ts';
-import { AdminRoomsPage } from './pages/admin-rooms-page.ts';
+import { HomePage } from '../pages/home-page.ts';
+import { AdminLoginPage } from '../pages/admin-login-page.ts';
+import { AdminMessagesPage } from '../pages/admin-messages-page.ts';
+import { PlatformApiClient } from '../clients/platform-api-client.ts';
+import { PLATFORM_CREDENTIALS, UI_BASE_URL } from '../config.ts';
+import { buildRoomPayload } from '../data/room-data.ts';
+import { buildMessage } from '../data/message-data.ts';
+import type { ContactMessage, MessageSummary, Room, RoomPayload } from '../types/platform.types.ts';
+import { AdminRoomsPage } from '../pages/admin-rooms-page.ts';
 
 type TestFixtures = {
     homePage: HomePage, adminLoginPage: AdminLoginPage, adminMessagesPage: AdminMessagesPage, adminRoomsPage: AdminRoomsPage,

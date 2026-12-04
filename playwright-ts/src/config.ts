@@ -1,4 +1,4 @@
-import type { Credentials } from './booking.types.ts';
+import type { Credentials } from './types/booking.types.ts';
 
 // API helper
 export const BASE_URL = process.env.BASE_URL ?? 'https://restful-booker.herokuapp.com';

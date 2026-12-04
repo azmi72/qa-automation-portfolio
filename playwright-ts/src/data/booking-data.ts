@@ -1,4 +1,4 @@
-import type { Booking } from './booking.types.ts';
+import type { Booking } from '../types/booking.types.ts';
 
 // API helper
 export function buildBookingPayload(overrides: Partial<Booking> = {}): Booking {

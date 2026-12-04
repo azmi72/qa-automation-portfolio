@@ -1,7 +1,7 @@
 import type { APIRequestContext, APIResponse } from '@playwright/test';
-import type { ContactMessage, RoomPayload } from './platform.types.ts';
-import type { Credentials } from './booking.types.ts';
-import { buildAuthHeaders } from './auth.ts';
+import type { ContactMessage, RoomPayload } from '../types/platform.types.ts';
+import type { Credentials } from '../types/booking.types.ts';
+import { buildAuthHeaders } from '../utils/auth.ts';
 
 // UI helper
 export class PlatformApiClient {

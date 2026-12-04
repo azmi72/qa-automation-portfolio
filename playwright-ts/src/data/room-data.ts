@@ -1,4 +1,4 @@
-import type { RoomPayload } from './platform.types.ts';
+import type { RoomPayload } from '../types/platform.types.ts';
 
 // UI helper
 export function buildRoomPayload(overrides: Partial<RoomPayload> = {}): RoomPayload {

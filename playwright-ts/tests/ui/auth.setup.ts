@@ -1,4 +1,4 @@
-import { test as setup, expect } from '../../src/ui-fixtures.ts';
+import { test as setup, expect } from '../../src/fixtures/ui-fixtures.ts';
 import { ADMIN_STATE, PLATFORM_CREDENTIALS } from '../../src/config.ts';
 
 setup('log in as admin and save the session', async ({ adminLoginPage, page }) => {

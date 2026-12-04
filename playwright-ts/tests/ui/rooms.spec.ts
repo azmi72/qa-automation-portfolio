@@ -1,4 +1,4 @@
-import { test, expect } from '../../src/ui-fixtures.ts';
+import { test, expect } from '../../src/fixtures/ui-fixtures.ts';
 import { ADMIN_STATE } from '../../src/config.ts';
 
 test.use({ storageState: ADMIN_STATE });

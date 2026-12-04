@@ -1,5 +1,5 @@
 import type { Locator, Page } from '@playwright/test';
-import type { Credentials } from '../booking.types.ts';
+import type { Credentials } from '../types/booking.types.ts';
 
 // UI helper
 export class AdminLoginPage {

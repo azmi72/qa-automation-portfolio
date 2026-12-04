@@ -1,4 +1,4 @@
-import type { ContactMessage } from './platform.types.ts';
+import type { ContactMessage } from '../types/platform.types.ts';
 
 
 // UI helper

@@ -1,4 +1,4 @@
-import { test, expect } from '../../src/ui-fixtures.ts';
+import { test, expect } from '../../src/fixtures/ui-fixtures.ts';
 import { PLATFORM_CREDENTIALS } from '../../src/config.ts';
 
 test('admin login with valid credentials opens the rooms page', { tag: ['@smoke', '@positive'] }, async ({ adminLoginPage, page }) => {
